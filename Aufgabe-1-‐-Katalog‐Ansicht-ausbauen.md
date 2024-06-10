@@ -12,6 +12,7 @@ Aktuell haben wir nur einen Filter nach `categories`. Wir wollen aber auch nach 
 - Preis
 - Hersteller
 - Versand
+- Anzahl der Bewertungen
 
 ## Sortiermöglichkeiten einbauen
 Was wäre ein Katalog ohne die Möglichkeit, nach Preis auf- und absteigend zu sortieren? Daneben sollen noch folgende Sortierungen ermöglicht werden:
@@ -19,7 +20,15 @@ Was wäre ein Katalog ohne die Möglichkeit, nach Preis auf- und absteigend zu s
 - Name
 - Top-Seller
 
-Nützliche Links:
+## Produkt-Kachel erweitern
+Nur den Titel auf der Produktkachel anzuzeigen ist wenig informativ. Daher wollen wir zusaätzlich
+- den Preis anzeigen
+- einen kurzen Beschreibungstext darstellen
+- Das Titelbild zeigen
+- Anzahl der Bewertungen
+- Eine Info, wenn das Produkt über kostenlose Lieferung verfügt
+
+## Links
 
 - Doku zu Vue mit Algolia [vue-instantsearch](https://www.algolia.com/doc/guides/building-search-ui/what-is-instantsearch/vue/).
 - Widget Showcase: https://www.algolia.com/doc/guides/building-search-ui/widgets/showcase/vue/
@@ -27,3 +36,8 @@ Nützliche Links:
 - Sortierung
   - https://www.algolia.com/doc/guides/managing-results/refine-results/sorting/in-depth/exhaustive-sort/
   - https://www.algolia.com/doc/guides/managing-results/refine-results/sorting/how-to/sort-by-attribute/
+- Vue3
+  - Conditional Rendering: https://vuejs.org/guide/essentials/conditional.html
+  - Komponenten-Basics: https://vuejs.org/guide/essentials/component-basics.html
+- Bootstrap: https://getbootstrap.com/docs/5.2/getting-started/introduction/
+- Icons via Fontawesome: https://fontawesome.com/search (nutze HTML-Einbettung)
