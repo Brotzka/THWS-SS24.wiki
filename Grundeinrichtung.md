@@ -14,3 +14,4 @@
 - Neues Projekt anlegen
 - Neuen Index anlegen "products" mit E-Commerce Beispieldaten
 - Config aus Repo importieren
+- API Key erstellen
