@@ -27,6 +27,14 @@ Nur den Titel auf der Produktkachel anzuzeigen ist wenig informativ. Daher wolle
 - Das Titelbild zeigen
 - Anzahl der Bewertungen
 - Eine Info, wenn das Produkt über kostenlose Lieferung verfügt
+- Ordentliche Anordnung der Kacheln
+
+## Aktuelle Filter 
+
+Der Nutzer sollte sehen, welche Filter er aktuell gesetzt hat. Zudem soll er die Möglichkeit haben, diese einfach zurückzusetzen.
+
+## Paginierung
+Als User möchte ich die Möglichkeit haben, durch die Ergebnisse zu blättern. Zudem möchte ich die Anzahl der Einträge pro Seite konfigurieren können.
 
 ## Links
 
