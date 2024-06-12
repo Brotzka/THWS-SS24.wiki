@@ -68,6 +68,7 @@ https://www.algolia.com/doc/api-reference/widgets/hits-per-page/vue/
   - https://www.algolia.com/doc/guides/managing-results/refine-results/sorting/in-depth/exhaustive-sort/
   - https://www.algolia.com/doc/guides/managing-results/refine-results/sorting/how-to/sort-by-attribute/
 - Vue3
+  - Doku allgemein: https://vuejs.org/guide/introduction.html
   - Conditional Rendering: https://vuejs.org/guide/essentials/conditional.html
   - Komponenten-Basics: https://vuejs.org/guide/essentials/component-basics.html
 - Bootstrap: https://getbootstrap.com/docs/5.2/getting-started/introduction/
